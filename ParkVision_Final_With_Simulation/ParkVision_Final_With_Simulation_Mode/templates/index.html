@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ParkVision Smart Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🚗 ParkVision – Smart Parking Monitoring</h1>
+
+<div class="card">
+    <img src="{{ url_for('video') }}" width="950">
+</div>
+
+<div class="info">
+    <h3>Live Parking Status</h3>
+    <p>Green = Free | Red = Occupied</p>
+</div>
+
+</body>
+</html>

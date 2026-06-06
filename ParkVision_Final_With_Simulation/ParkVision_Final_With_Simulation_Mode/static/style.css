@@ -1,0 +1,22 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+.card {
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    width: 1000px;
+}
+
+.card img {
+    border-radius: 10px;
+}
+
+.info {
+    margin-top: 20px;
+}
